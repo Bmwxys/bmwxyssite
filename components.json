@@ -1,0 +1,10 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "default",
+  "rsc": true,
+  "registry": "new-york",
+  "resolvedPaths": {
+    "@/components": "./components",
+    "@/lib/utils": "./lib/utils.ts"
+  }
+}
